@@ -1,0 +1,196 @@
+
+    <!DOCTYPE html>
+    <html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <style>
+            body { background: #f0f2f5; font-family: sans-serif; padding-bottom: 50px; }
+            .section-title { background: #1a2a6c; color: white; padding: 15px; text-align: center; font-weight: bold; text-transform: uppercase; margin: 20px 0; border-radius: 10px; }
+            .accordion-item { border: none; margin-bottom: 10px; border-radius: 12px !important; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+            
+            /* Colori differenziati */
+            .card-csc { border-left: 8px solid #0056b3; }
+            .card-cotral { border-left: 8px solid #ff7e00; background: #fffcf5; }
+            .badge-cotral { background: #ff7e00; color: white; padding: 3px 8px; border-radius: 5px; font-size: 0.7rem; }
+            .badge-csc { background: #0056b3; color: white; padding: 3px 8px; border-radius: 5px; font-size: 0.7rem; }
+            
+            .time-display { font-size: 1.6rem; font-weight: 800; min-width: 85px; color: #222; }
+            .stop-row { display: flex; padding: 10px; border-bottom: 1px solid #eee; background: white; align-items: center; }
+            .stop-time { font-weight: bold; color: #007bff; min-width: 60px; font-family: monospace; }
+            .instruction-banner { background: #fff3cd; color: #856404; padding: 10px; text-align: center; font-size: 0.85rem; border-radius: 8px; margin-bottom: 20px; border: 1px solid #ffeeba; }
+        </style>
+    </head>
+    <body>
+        <div class="container" style="max-width: 550px; padding-top: 20px;">
+            <h2 class="text-center fw-bold mb-4">📍 BUS DASHBOARD</h2>
+            <div class="instruction-banner">👇 <b>CLICCA SULL'ORARIO</b> per vedere tutte le fermate</div>
+
+            <div class="section-title">⬅️ ANDATA: Valmontone ➔ Cave</div>
+            <div class="accordion shadow-sm" id="andataAcc">
+    
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a1">
+                        <div class="time-display">05:57</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">CAVE (V. Venzi)</small></div>
+                    </button></h2>
+                    <div id="a1" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">06:01</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div><div class="stop-row"><div class="stop-time">06:02</div><div class="stop-name">VALMONTONE | Casello #f13695</div></div><div class="stop-row"><div class="stop-time">06:03</div><div class="stop-name">via dei lecci</div></div><div class="stop-row"><div class="stop-time">06:04</div><div class="stop-name">via artena,1</div></div><div class="stop-row"><div class="stop-time">06:05</div><div class="stop-name">VALMONTONE | Casello #f13681</div></div><div class="stop-row"><div class="stop-time">06:07</div><div class="stop-name">VALMONTONE | stazione FS #f3602</div></div><div class="stop-row"><div class="stop-time">06:08</div><div class="stop-name">via genazzano,4</div></div><div class="stop-row"><div class="stop-time">06:09</div><div class="stop-name">Via Genazzano (Colle Cannetaccia) #f14470</div></div><div class="stop-row"><div class="stop-time">06:10</div><div class="stop-name">via genazzano,2</div></div><div class="stop-row"><div class="stop-time">06:13</div><div class="stop-name">via speciano,12</div></div><div class="stop-row"><div class="stop-time">06:14</div><div class="stop-name">via speciano,9</div></div><div class="stop-row"><div class="stop-time">06:15</div><div class="stop-name">via speciano,8</div></div><div class="stop-row"><div class="stop-time">06:17</div><div class="stop-name">via speciano,6</div></div><div class="stop-row"><div class="stop-time">06:18</div><div class="stop-name">via speciano,4</div></div><div class="stop-row"><div class="stop-time">06:19</div><div class="stop-name">via speciano,2</div></div><div class="stop-row"><div class="stop-time">06:20</div><div class="stop-name">via sergio sessi, 1</div></div><div class="stop-row"><div class="stop-time">06:21</div><div class="stop-name">CAVE | Viale Venzi #f14587</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a2">
+                        <div class="time-display">06:53</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">CAVE (V. Pio XII)</small></div>
+                    </button></h2>
+                    <div id="a2" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">06:57</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div><div class="stop-row"><div class="stop-time">06:58</div><div class="stop-name">VALMONTONE | stazione FS #f3602</div></div><div class="stop-row"><div class="stop-time">06:59</div><div class="stop-name">via genazzano,4</div></div><div class="stop-row"><div class="stop-time">07:00</div><div class="stop-name">Via Genazzano #f14470</div></div><div class="stop-row"><div class="stop-time">07:04</div><div class="stop-name">via speciano,12</div></div><div class="stop-row"><div class="stop-time">07:05</div><div class="stop-name">via speciano,9</div></div><div class="stop-row"><div class="stop-time">07:06</div><div class="stop-name">via speciano,8</div></div><div class="stop-row"><div class="stop-time">07:07</div><div class="stop-name">via speciano,6</div></div><div class="stop-row"><div class="stop-time">07:08</div><div class="stop-name">via speciano,4</div></div><div class="stop-row"><div class="stop-time">07:09</div><div class="stop-name">via speciano,2</div></div><div class="stop-row"><div class="stop-time">07:10</div><div class="stop-name">CAVE | Viale Pio XII #f6023</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a3">
+                        <div class="time-display">07:08</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">CAVE (V. Venzi)</small></div>
+                    </button></h2>
+                    <div id="a3" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">07:12</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div><div class="stop-row"><div class="stop-time">07:13</div><div class="stop-name">VALMONTONE | Casello #f13695</div></div><div class="stop-row"><div class="stop-time">07:14</div><div class="stop-name">via deil lecci</div></div><div class="stop-row"><div class="stop-time">07:15</div><div class="stop-name">via artena,1</div></div><div class="stop-row"><div class="stop-time">07:16</div><div class="stop-name">VALMONTONE | Casello #f13681</div></div><div class="stop-row"><div class="stop-time">07:18</div><div class="stop-name">VALMONTONE | stazione FS #f3602</div></div><div class="stop-row"><div class="stop-time">07:19</div><div class="stop-name">via genazzano,4</div></div><div class="stop-row"><div class="stop-time">07:20</div><div class="stop-name">Via Genazzano #f14470</div></div><div class="stop-row"><div class="stop-time">07:24</div><div class="stop-name">via speciano,12</div></div><div class="stop-row"><div class="stop-time">07:31</div><div class="stop-name">via sergio sessi, 1</div></div><div class="stop-row"><div class="stop-time">07:34</div><div class="stop-name">CAVE | Viale Pio XII #f6023</div></div></div></div></div>
+                <div class="accordion-item card-cotral">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a4">
+                        <div class="time-display">07:16</div>
+                        <div class="ms-2"><span class="badge-cotral">COTRAL</span><br><small class="text-muted">CAVE (V. Pio XII)</small></div>
+                    </button></h2>
+                    <div id="a4" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">07:20</div><div class="stop-name">VALMONTONE | Via Casilina (Matteotti) #f13709</div></div><div class="stop-row"><div class="stop-time">07:22</div><div class="stop-name">VALMONTONE | Casilina (S.Angelo) #f4831</div></div><div class="stop-row"><div class="stop-time">07:24</div><div class="stop-name">LABICO | Via Roma #f4841</div></div><div class="stop-row"><div class="stop-time">07:26</div><div class="stop-name">LABICO | Via Agrolatino #f4851</div></div><div class="stop-row"><div class="stop-time">07:31</div><div class="stop-name">PALESTRINA | Via Olmi #f4864</div></div><div class="stop-row"><div class="stop-time">07:52</div><div class="stop-name">CAVE | Viale Pio XII #f6023</div></div></div></div></div>
+                <div class="accordion-item card-cotral">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a5">
+                        <div class="time-display">14:44</div>
+                        <div class="ms-2"><span class="badge-cotral">COTRAL</span><br><small class="text-muted">CAVE (V. Pio XII)</small></div>
+                    </button></h2>
+                    <div id="a5" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">14:47</div><div class="stop-name">VALMONTONE | Via Casilina #f13709</div></div><div class="stop-row"><div class="stop-time">14:50</div><div class="stop-name">VALMONTONE | Via Casilina #f4831</div></div><div class="stop-row"><div class="stop-time">14:52</div><div class="stop-name">VALMONTONE | Via Casilina #f4834</div></div><div class="stop-row"><div class="stop-time">14:54</div><div class="stop-name">PALESTRINA | Via Quadrelle</div></div><div class="stop-row"><div class="stop-time">15:05</div><div class="stop-name">CAVE | Viale Pio XII #f6023</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a6">
+                        <div class="time-display">15:18</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">CAVE (V. Pio XII)</small></div>
+                    </button></h2>
+                    <div id="a6" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">15:22</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div><div class="stop-row"><div class="stop-time">15:23</div><div class="stop-name">VALMONTONE | Casello #f13695</div></div><div class="stop-row"><div class="stop-time">15:24</div><div class="stop-name">via genazzano,4</div></div><div class="stop-row"><div class="stop-time">15:29</div><div class="stop-name">via speciano,12</div></div><div class="stop-row"><div class="stop-time">15:35</div><div class="stop-name">CAVE | Viale Pio XII #f6023</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a7">
+                        <div class="time-display">16:14</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">CAVE (V. Venzi)</small></div>
+                    </button></h2>
+                    <div id="a7" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">16:18</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div><div class="stop-row"><div class="stop-time">16:22</div><div class="stop-name">VALMONTONE | Casello #f13681</div></div><div class="stop-row"><div class="stop-time">16:24</div><div class="stop-name">VALMONTONE | stazione FS #f3602</div></div><div class="stop-row"><div class="stop-time">16:30</div><div class="stop-name">via speciano,12</div></div><div class="stop-row"><div class="stop-time">16:38</div><div class="stop-name">CAVE | Viale Venzi #f14587</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a8">
+                        <div class="time-display">17:27</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">CAVE (V. Venzi)</small></div>
+                    </button></h2>
+                    <div id="a8" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">17:31</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div><div class="stop-row"><div class="stop-time">17:37</div><div class="stop-name">VALMONTONE | stazione FS #f3602</div></div><div class="stop-row"><div class="stop-time">17:43</div><div class="stop-name">via speciano,12</div></div><div class="stop-row"><div class="stop-time">17:51</div><div class="stop-name">CAVE | Viale Venzi #f14587</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a9">
+                        <div class="time-display">19:27</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">CAVE (V. Pio XII)</small></div>
+                    </button></h2>
+                    <div id="a9" class="accordion-collapse collapse" data-bs-parent="#andataAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">19:31</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div><div class="stop-row"><div class="stop-time">19:32</div><div class="stop-name">VALMONTONE | stazione FS #f3602</div></div><div class="stop-row"><div class="stop-time">19:38</div><div class="stop-name">via speciano,12</div></div><div class="stop-row"><div class="stop-time">19:44</div><div class="stop-name">CAVE | Viale Pio XII #f6023</div></div></div></div></div>
+            </div>
+
+            <div class="section-title">➡️ RITORNO: Cave ➔ Valmontone</div>
+            <div class="accordion shadow-sm" id="ritornoAcc">
+    
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r1">
+                        <div class="time-display">05:38</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">VALMONTONE FS</small></div>
+                    </button></h2>
+                    <div id="r1" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">05:41</div><div class="stop-name">CAVE | Viale Venzi #f14600</div></div><div class="stop-row"><div class="stop-time">05:43</div><div class="stop-name">CAVE | Viale Pio XII #f6059</div></div><div class="stop-row"><div class="stop-time">05:44</div><div class="stop-name">via speciano,1</div></div><div class="stop-row"><div class="stop-time">05:54</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r2">
+                        <div class="time-display">06:42</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">VALMONTONE FS</small></div>
+                    </button></h2>
+                    <div id="r2" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">06:45</div><div class="stop-name">CAVE | Viale Venzi #f14600</div></div><div class="stop-row"><div class="stop-time">06:47</div><div class="stop-name">CAVE | Viale Pio XII #f6059</div></div><div class="stop-row"><div class="stop-time">06:53</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div></div></div></div>
+                <div class="accordion-item card-cotral">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r3">
+                        <div class="time-display">06:49</div>
+                        <div class="ms-2"><span class="badge-cotral">COTRAL</span><br><small class="text-muted">VALMONTONE / COLL.</small></div>
+                    </button></h2>
+                    <div id="r3" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">06:51</div><div class="stop-name">CAVE | Viale Pio XII #f6059</div></div><div class="stop-row"><div class="stop-time">07:05</div><div class="stop-name">LABICO | Via Roma #f4842</div></div><div class="stop-row"><div class="stop-time">07:15</div><div class="stop-name">VALMONTONE | Via Casilina #f13708</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r4">
+                        <div class="time-display">06:53</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">VALMONTONE FS</small></div>
+                    </button></h2>
+                    <div id="r4" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">06:56</div><div class="stop-name">CAVE | Viale Venzi #f14600</div></div><div class="stop-row"><div class="stop-time">07:08</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div></div></div></div>
+                <div class="accordion-item card-cotral">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r5">
+                        <div class="time-display">12:55</div>
+                        <div class="ms-2"><span class="badge-cotral">COTRAL</span><br><small class="text-muted">VALMONTONE</small></div>
+                    </button></h2>
+                    <div id="r5" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">12:57</div><div class="stop-name">CAVE | Viale Pio XII #f6059</div></div><div class="stop-row"><div class="stop-time">13:14</div><div class="stop-name">VALMONTONE | Via Casilina #f13708</div></div></div></div></div>
+                <div class="accordion-item card-cotral">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r6">
+                        <div class="time-display">13:06</div>
+                        <div class="ms-2"><span class="badge-cotral">COTRAL</span><br><small class="text-muted">VALMONTONE</small></div>
+                    </button></h2>
+                    <div id="r6" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">13:08</div><div class="stop-name">CAVE | Viale Pio XII #f6059</div></div><div class="stop-row"><div class="stop-time">13:25</div><div class="stop-name">VALMONTONE | Via Casilina #f13708</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r7">
+                        <div class="time-display">15:07</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">VALMONTONE FS</small></div>
+                    </button></h2>
+                    <div id="r7" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">15:10</div><div class="stop-name">CAVE | Viale Venzi #f14600</div></div><div class="stop-row"><div class="stop-time">15:21</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r8">
+                        <div class="time-display">15:55</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">VALMONTONE FS</small></div>
+                    </button></h2>
+                    <div id="r8" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">15:58</div><div class="stop-name">CAVE | Viale Venzi #f14600</div></div><div class="stop-row"><div class="stop-time">16:11</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r9">
+                        <div class="time-display">17:08</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">VALMONTONE FS</small></div>
+                    </button></h2>
+                    <div id="r9" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">17:11</div><div class="stop-name">CAVE | Viale Venzi #f14600</div></div><div class="stop-row"><div class="stop-time">17:27</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div></div></div></div>
+                <div class="accordion-item card-csc">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#r10">
+                        <div class="time-display">19:16</div>
+                        <div class="ms-2"><span class="badge-csc">CSC</span><br><small class="text-muted">VALMONTONE FS</small></div>
+                    </button></h2>
+                    <div id="r10" class="accordion-collapse collapse" data-bs-parent="#ritornoAcc">
+                        <div class="accordion-body p-0">
+            <div class="stop-row"><div class="stop-time">19:19</div><div class="stop-name">CAVE | Viale Venzi #f14600</div></div><div class="stop-row"><div class="stop-time">19:30</div><div class="stop-name">VALMONTONE | Stazione FS #f13682</div></div></div></div></div>
+            </div>
+            <p class="text-center mt-5 text-muted small">Dati aggiornati estratti dal documento fornito</p>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+    </html>
+    
